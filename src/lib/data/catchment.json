@@ -1,0 +1,16 @@
+{
+  "name": "Abbott's Barton Barn catchment",
+  "outputAreas": [
+    "E00118142",
+    "E00118146",
+    "E00118156",
+    "E00118157",
+    "E00118158",
+    "E00184995",
+    "E00118144"
+  ],
+  "comparison": {
+    "name": "England",
+    "code": "E92000001"
+  }
+}

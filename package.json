@@ -7,6 +7,8 @@
 		"dev": "vite dev",
 		"build": "vite build",
 		"preview": "vite preview",
+		"update:population": "node scripts/update-population.mjs",
+		"test": "node --test scripts/*.test.mjs",
 		"prepare": "svelte-kit sync || echo ''",
 		"ghpages": "gh-pages -d build"
 	},

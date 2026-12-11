@@ -4,6 +4,7 @@ import {Map, MapSource, MapLayer, MapTooltip} from '@onsvisual/svelte-maps';
 import { getData, getColor, getTopo } from "$lib/js/utils.js";
 import shopVoronoi from "$lib/data/proposed_location_shop_voronoi.json"
 import points from "$lib/data/all_facilities.json"
+import catchment from "$lib/data/catchment.json"
 
 const oaBoundaries = {
     url: "https://cdn.ons.gov.uk/maptiles/administrative/2021/oa/v3/boundaries/{z}/{x}/{y}.pbf",
@@ -23,7 +24,7 @@ const baseMap = {
 
 let map;
 
-let outputAreas=["E00118142", "E00118146", "E00118156", "E00118157", "E00118158", "E00184995", "E00118144"];
+const outputAreas = catchment.outputAreas;
 
 
 

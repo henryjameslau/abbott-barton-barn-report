@@ -1,0 +1,91 @@
+{
+  "retrievedAt": "2026-12-11T14:46:04.736Z",
+  "outputAreas": [
+    "E00118142",
+    "E00118146",
+    "E00118156",
+    "E00118157",
+    "E00118158",
+    "E00184995",
+    "E00118144"
+  ],
+  "sources": [
+    "https://www.ons.gov.uk/visualisations/customprofiles/data/topics.json",
+    "https://www.nomisweb.co.uk/api/v01/dataset/NM_2014_1.data.csv?date=2025&c_age=200&measures=20100&gender=0&geography=MAKE%7CCatchment%7CE00118142%3BE00118146%3BE00118156%3BE00118157%3BE00118158%3BE00184995%3BE00118144%2CE92000001&select=geography_code%2Cdate%2Cc_age%2Cmeasures%2Cobs_value",
+    "https://www.nomisweb.co.uk/api/v01/dataset/NM_2059_1.data.csv?date=2021&c2021_hh_1=0&measures=20100&geography=MAKE%7CCatchment%7CE00118142%3BE00118146%3BE00118156%3BE00118157%3BE00118158%3BE00184995%3BE00118144%2CE92000001&select=geography_code%2Cdate%2Cc2021_hh_1%2Cmeasures%2Cobs_value",
+    "https://www.nomisweb.co.uk/api/v01/dataset/NM_2014_1.data.csv?date=2025&c_age=1%2C3%2C4%2C5%2C6%2C7%2C8%2C9%2C10%2C11%2C12%2C13%2C14%2C15%2C16%2C17%2C18%2C210&measures=20100&gender=0&geography=MAKE%7CCatchment%7CE00118142%3BE00118146%3BE00118156%3BE00118157%3BE00118158%3BE00184995%3BE00118144%2CE92000001&select=geography_code%2Cdate%2Cc_age%2Cmeasures%2Cobs_value"
+  ],
+  "profile": {
+    "areas": [
+      "Abbott's Barton Barn catchment",
+      "England"
+    ],
+    "tables": [
+      {
+        "key": "population",
+        "data": [
+          2490,
+          58834812
+        ],
+        "range": [
+          2025
+        ]
+      },
+      {
+        "key": "households",
+        "data": [
+          982,
+          23436085
+        ],
+        "range": [
+          2021
+        ]
+      },
+      {
+        "key": "resident_age",
+        "data": [
+          5.3,
+          7.1,
+          8.4,
+          5.6,
+          4.2,
+          4.6,
+          5.5,
+          7.2,
+          8,
+          8.3,
+          8.1,
+          4.1,
+          4.8,
+          4,
+          3.5,
+          3.6,
+          3,
+          4.8,
+          5.1,
+          5.6,
+          6,
+          5.9,
+          6,
+          6.6,
+          6.9,
+          7,
+          6.6,
+          6.1,
+          6.2,
+          6.6,
+          6.2,
+          5.2,
+          4.4,
+          4.2,
+          2.7,
+          2.6
+        ],
+        "range": [
+          2025
+        ]
+      }
+    ],
+    "polygons": []
+  }
+}
